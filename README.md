@@ -2,6 +2,8 @@
 
 Structure-aware document chunker for Markdown and PDF that preserves heading hierarchies and overlap metadata for retrieval-augmented generation pipelines.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## The problem
 
 Naive chunking breaks semantic structure: fixed-size windows cut mid-sentence, discard section titles, and lose the parent-child relationship between headings. Downstream retrieval then returns orphaned fragments without context, hurting both recall and answer quality.
